@@ -9,6 +9,11 @@ Patch0: gettext-lint-0.4-check_formats.patch
 Group: Development/Other
 Requires: gettext
 BuildArchitectures: noarch
+BuildRequires:	autoconf
+BuildRequires:	automake
+BuildRequires:	libtool-base
+BuildRequires:	slibtool
+BuildRequires:	make
 BuildRequires: python-devel
 BuildRoot: %{_tmppath}/%{name}-%{version}-%{release}-root
 
