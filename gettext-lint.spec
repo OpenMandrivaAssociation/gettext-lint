@@ -1,7 +1,7 @@
 Name: gettext-lint
 Summary: Gettext linting tools
 Version: 0.4
-Release: 7
+Release: 8
 License: GPL
 URL: https://gettext-lint.sourceforge.net/
 Source: http://prdownloads.sourceforge.net/%name/%name-%version.tar.bz2
